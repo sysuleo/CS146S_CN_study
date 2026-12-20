@@ -71,6 +71,10 @@ READING_ORDER = {
     "w9-software-factory": 2,
     "w9-openinspect-background-agents": 3,
     "w9-warpbench": 4,
+    "w10-slopcodebench": 1,
+    "w10-ai-spend-roi": 2,
+    "w10-steps-of-ai-adoption": 3,
+    "w10-uber-software-factory-cost": 4,
 }
 
 TRANSCRIPT_PAGES = {
@@ -208,6 +212,12 @@ def coverage_note(meta):
         return "正文逐段对照翻译；参考文献与附录未翻译，完整原文见页首链接。"
     if meta.get("slug") == "w3-browse-sh":
         return "产品说明、CLI 用法与示例逐段翻译；站点目录条目未逐条翻译。"
+    if meta.get("slug") == "w10-ai-spend-roi":
+        return "本页翻译原文公开可见的免费预览部分（引言、第 1–3 节与第 4 节开头）；付费墙之后的第 4–7 节未公开，完整内容见页首链接。"
+    if meta.get("slug") == "w10-steps-of-ai-adoption":
+        return "原文为 Claude Artifact；本页依据作者公开的 Google Docs 镜像与 X 原帖逐段精译，Artifact 页面在部分网络环境无法直接打开。"
+    if meta.get("slug") == "w10-slopcodebench":
+        return "原文为 scbench.ai 首页与 Design Philosophy 页；首页的代码动画与随机题目卡片未逐字复现，题目全集见原文 /problems 页。"
     if meta.get("kind") == "课堂实录":
         return (
             "本页按讲课顺序精译技术内容，删除寒暄、课程行政、口头填充和无法辨认片段；"
@@ -273,8 +283,17 @@ def build_article(page, prev_page, next_page):
     )
 
 
+def week_reading_counts():
+    path = ROOT / "data" / "syllabus2026.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {i + 1: len(week.get("reading", [])) for i, week in enumerate(data)}
+
+
 def build_index(pages):
     groups = {}
+    counts = week_reading_counts()
     for page in pages:
         groups.setdefault(page["week"], []).append(page)
 
@@ -300,6 +319,11 @@ def build_index(pages):
             )
         if items:
             body = f'<div class="card-grid">{"".join(items)}</div>'
+        elif counts.get(week):
+            body = (
+                f'<p class="week-empty">本周官网列出了 {counts[week]} 篇阅读材料，中文学习页待补充。'
+                f'<a href="../schedule.html#w{week}">查看本周阅读链接 →</a></p>'
+            )
         else:
             body = (
                 '<p class="week-empty">本周课程没有指定阅读材料，内容以课堂讲授为主。'

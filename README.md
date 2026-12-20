@@ -8,12 +8,12 @@
 
 课程原名：Stanford CS146S: The Modern Software Developer · Fall 2026
 
-非官方中文学习站 · 官网内容同步于 2026-11-19
+非官方中文学习站 · 官网内容同步于 2026-12-20
 
 </div>
 
-![学习页](https://img.shields.io/badge/学习页-28-8c1515?style=flat-square)
-![本地链接](https://img.shields.io/badge/本地链接-554%20%2F%200%20缺失-1f6feb?style=flat-square)
+![学习页](https://img.shields.io/badge/学习页-32-8c1515?style=flat-square)
+![本地链接](https://img.shields.io/badge/本地链接-633%20%2F%200%20缺失-1f6feb?style=flat-square)
 ![课堂PPT](https://img.shields.io/badge/课堂PPT-52页-6f42c1?style=flat-square)
 
 > 本项目不隶属于 Stanford，也不代表课程团队。课程原文、讲稿、PPT 与图片的版权归原作者或原机构所有；本仓库只整理个人学习所需的翻译、注释与阅读工具。详见 [NOTICE.md](NOTICE.md)。
@@ -27,7 +27,7 @@ CS146S 的材料分散在官网、博客、论文、产品文档、Slides、tran
 | 你想做的事 | 点这里 |
 |---|---|
 | 按周看主题、阅读、Slides 和视频 | [**课程表**](https://oreomolly.cn/CS146S_CN_study/schedule.html)：打开站点就是这一页 |
-| 挑一篇中译开始读 | [**学习资料索引**](https://oreomolly.cn/CS146S_CN_study/study/)：28 篇，按周分组，标注时长与类型 |
+| 挑一篇中译开始读 | [**学习资料索引**](https://oreomolly.cn/CS146S_CN_study/study/)：32 篇，按周分组，标注时长与类型 |
 | 先看一篇长文感受一下 | [深入 Claude Code：生产级 Agent 的设计空间](https://oreomolly.cn/CS146S_CN_study/study/w1-dive-into-claude-code.html)（45 min） |
 | 看课堂实录与逐页 PPT | [生产级 Coding Agent 的 Harness 解剖（9/24）](https://oreomolly.cn/CS146S_CN_study/study/w1-lecture-9-24-transcript.html)（20 min） |
 
@@ -38,9 +38,9 @@ CS146S 的材料分散在官网、博客、论文、产品文档、Slides、tran
 | 模块 | 内容 |
 |---|---|
 | 课程表 | 按周整理主题、阅读、课堂安排、Slides、transcript、嘉宾与视频链接，并回链到对应学习页 |
-| 学习页 | 28 个页面，每页固定包含「总结 / 原文逐段对照翻译 / 学习者视角 / 拓展」 |
+| 学习页 | 32 个页面，每页固定包含「总结 / 原文逐段对照翻译 / 学习者视角 / 拓展」 |
 | 课堂资料 | 3 篇课堂实录按讲课顺序整理；52 张 PPT 按讲稿段落逐页插入 |
-| 原文图表 | 107 个本地图片（含多格式兼容副本），按原文 H2/H3 原位保留 |
+| 原文图表 | 127 个本地图片（含多格式兼容副本），按原文 H2/H3 原位保留 |
 | 阅读体验 | 左侧粘性目录、滚动高亮、窄屏折叠，不依赖前端框架 |
 
 页面结构、本地链接、PPT 数量和缺失图片都有脚本可复核（`make check`），不是靠人工点开的清单。
@@ -81,9 +81,9 @@ CS146S 的材料分散在官网、博客、论文、产品文档、Slides、tran
 
 | 项目 | 当前状态 |
 |---|---|
-| Fall 2026 课表 | 已按 2026-11-19 官网同步，包括 Week 8–10 的阅读、Slides 与嘉宾变更 |
-| 学习页 | 28 个页面均已精修 |
-| 阅读材料 | 25 篇已中译；Week 8/9 新增的 8 篇已全部补齐 |
+| Fall 2026 课表 | 已按 2026-12-20 官网同步，包括 Week 8 嘉宾 Slides、Week 10 Slides 与 4 篇新增阅读 |
+| 学习页 | 32 个页面均已精修（其中 1 篇付费文章仅精译公开预览部分） |
+| 阅读材料 | 29 篇已中译；Week 8/9 新增的 8 篇与 Week 10 新增的 4 篇阅读均已补齐（其中 *What’s the ROI of software engineers’ spending on AI?* 仅公开预览部分可译） |
 | 课堂实录 | 9/24、9/29、10/1 三篇已整理并插入 PPT |
 | 课堂 PPT | 52 页，9/24 17 页、9/29 18 页、10/1 17 页，图片缺失 0 |
 | 原文图表 | 已下载到本地并按原文章节回填 |
@@ -96,7 +96,10 @@ CS146S 的材料分散在官网、博客、论文、产品文档、Slides、tran
 - *Dive into Claude Code* 采用章节级精译，覆盖全部章节；参考文献与附录从略。
 - 课堂实录覆盖技术讲授与技术问答；寒暄、重复表述和无法辨认的现场互动从略。
 - 产品文档的超长目录、兼容性名单可概括处理，但会在页内注明。
-- 2026 年秋季课程仍在进行，后续官网更新需要重新同步。
+- *What’s the ROI of software engineers’ spending on AI?* 为付费文章，仅公开预览部分（引言、第 1–3 节与第 4 节开头）可翻译。
+- *Steps of AI Adoption* 原文为 Claude Artifact，本页依据作者公开的 Google Docs 镜像与 X 原帖翻译。
+- *SlopCodeBench* 覆盖官网首页与 Design Philosophy 页；交互式动画和随机题目卡片未逐字复刻。
+- 2026 年秋季课程已于 12 月 3 日结课；官网 Syllabus 已同步至 2026-12-20，后续若有补充材料会继续更新。
 
 ## 本地运行与二次构建
 
@@ -120,7 +123,7 @@ venv / Docker / systemd / Nginx / 运维接口 / 端口配置见 [docs/DEPLOY.md
 │     ├─ index.html          # 站点根入口，跳转到 schedule.html
 │     ├─ schedule.html       # 课程表
 │     ├─ admin.html          # 运维面板
-│     └─ study/              # 28 个学习页 + 图片 / PPT 资源
+│     └─ study/              # 32 个学习页 + 图片 / PPT 资源
 ├─ content/
 │  ├─ study_src/             # 学习页 Markdown 源文件
 │  └─ schedule.md            # 课程表 Markdown

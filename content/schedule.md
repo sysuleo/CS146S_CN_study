@@ -2,7 +2,7 @@
 
 来源：<https://themodernsoftware.dev/> 的 Syllabus 分页（页面为前端 Tab，无独立 syllabus URL）
 
-> 中文学习站：<study/index.html>（25 篇阅读材料 + 3 篇课堂实录的中文精译、学习者总结与延伸练习）
+> 中文学习站：<study/index.html>（29 篇阅读材料 + 3 篇课堂实录的中文精译、学习者总结与延伸练习）
 
 ## 课程信息
 
@@ -26,9 +26,9 @@
 | Week 5（10/20、10/22） | 让仓库达到 Agent-ready（结构、文档、检查）<br>[Slides](https://docs.google.com/presentation/d/1yCxocmUrGIN7IrC42WB6NW08PtYYFLe1ombDj3Ay6_8/edit?usp=drive_link) | 嘉宾：Eno Reyes（CTO @ Factory）<br>[个人主页](https://www.linkedin.com/in/enoreyes) · [Slides](https://drive.google.com/file/d/1Nbi1QEdiLXFBFAu1lRKkTkd85QRGpWOx/view?usp=drive_link) | Agent-Ready 代码库 | [Making Codebases Agent Ready](https://www.youtube.com/watch?v=ShuJ_CN6zr4)<br>[Making Ergonomic Repositories](https://x.com/trybasis/status/2056881705269580023) |
 | Week 6（10/27、10/29） | Agentic code review：最佳实践与架构<br>[Slides](https://docs.google.com/presentation/d/1u8WYtFj0O9yc4H4JX9D4URYKhDzvrAGKLzn38DXSrak/edit?usp=drive_link) | 嘉宾：Silas Alberti（Chief Research Officer @ Cognition）<br>[个人主页](https://sil.as) | Agent 代码审查 | [Layered Code Review and Risk-Based Human Oversight](https://x.com/addyosmani/status/2114604912520921136)<br>[Coordinating Specialist Review Agents at Scale](https://blog.cloudflare.com/ai-code-review)<br>[Beyond the Diff: Context, Testing, and Model Selection](https://greptile.com/blog/how-to-build-a-code-review-agent) |
 | Week 7（11/3、11/5） | **停课：学校假期** | 嘉宾：Isaac Evans（CEO @ Semgrep）<br>[个人主页](https://www.linkedin.com/in/isaacevans) | 安全（Security） | — |
-| Week 8（11/10、11/12） | Background agents：异步启动任务<br>[Slides](https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?usp=sharing) | 嘉宾：Rajesh Bhatia（Senior Director @ Cloudflare）<br>[个人主页](https://www.linkedin.com/in/rajeshbh) | 后台 Agent | [Spotify: From Migration Scripts to Agent Fleets](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1)<br>[Stripe: From Slack Message to Review-Ready PR](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)<br>[Ramp: Giving Agents the Tools to Prove Their Work](https://builders.ramp.com/post/why-we-built-our-background-agent)<br>[LangChain: Inside an Open-Source Software Factory](https://github.com/langchain-ai/open-swe) |
+| Week 8（11/10、11/12） | Background agents：异步启动任务<br>[Slides](https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?usp=sharing) | 嘉宾：Rajesh Bhatia（Senior Director @ Cloudflare）<br>[个人主页](https://www.linkedin.com/in/rajeshbh) · [Slides](https://off-the-laptop.rajesh.workers.dev) | 后台 Agent | [Spotify: From Migration Scripts to Agent Fleets](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1)<br>[Stripe: From Slack Message to Review-Ready PR](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)<br>[Ramp: Giving Agents the Tools to Prove Their Work](https://builders.ramp.com/post/why-we-built-our-background-agent)<br>[LangChain: Inside an Open-Source Software Factory](https://github.com/langchain-ai/open-swe) |
 | Week 9（11/17、11/19） | 软件工厂与自改进的软件系统（The Software Factory and self-improving software systems）<br>[Slides](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?usp=sharing) | 嘉宾：Michele Catasta（President @ Replit）<br>[个人主页](https://www.linkedin.com/in/michelecatasta) | The Software Factory | [From Issue to Pull Request: A Warp Factory Example](https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/02-sdlc-issue-to-pr)<br>[The Software Factory](https://software-factory.dev)<br>[OpenInspect](https://openinspect.dev)<br>[WarpBench: Evaluating Coding Agents](https://warp.dev/factories/benchmarks/warpbench) |
-| Week 10（12/1、12/3） | Building the AI-native team（MCP portal、LLM gateway、组织模式、成本优化、模型路由） | Software taste and what's left for humans | The AI-Native Team + The Future | — |
+| Week 10（12/1、12/3） | Building the AI-native team（MCP portal、LLM gateway、组织模式、成本优化、模型路由）<br>[Slides](https://docs.google.com/presentation/d/1_IFHgkackR6CIrV-emKKN65FD-1GJxvT0fmifVgSf-8/edit?usp=drive_link) | Software taste and what's left for humans<br>[Slides](https://docs.google.com/presentation/d/1aNInh2nx8cvw5hy3qW6Nt3RfKoiw2oIMXml9min_H5I/edit?usp=sharing) | The AI-Native Team + The Future | [SlopCodeBench: Measuring Code Quality Over Time](https://scbench.ai)<br>[Does AI Spending Translate to Faster Shipping?](https://substack.com/home/post/p-221357696)<br>[Steps of AI Adoption](https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa)<br>[Uber Engineering: Managing AI Coding Costs](https://x.com/ubereng/status/2093444169037762840?s=43) |
 
 ## 每周主题细目
 
@@ -122,6 +122,11 @@
 - 组织级落地模式
 - 软件品味与人类判断的持久价值
 - 周二 12/1 讲 AI-native team 建设（MCP portal、LLM gateway、组织模式、成本优化、模型路由）；周四 12/3 讲软件品味与留给人类的工作
+- 资料：
+  - [SlopCodeBench: Measuring Code Quality Over Time](https://scbench.ai)
+  - [Does AI Spending Translate to Faster Shipping?](https://substack.com/home/post/p-221357696)
+  - [Steps of AI Adoption](https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa)
+  - [Uber Engineering: Managing AI Coding Costs](https://x.com/ubereng/status/2093444169037762840?s=43)
 
 ## 说明
 

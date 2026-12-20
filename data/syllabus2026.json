@@ -357,7 +357,14 @@
       {
         "date": "Thu 11/12:",
         "lead": "Guest: Rajesh Bhatia (Senior Director @ Cloudflare)",
-        "profile": "https://www.linkedin.com/in/rajeshbh"
+        "profile": "https://www.linkedin.com/in/rajeshbh",
+        "links": [
+          {
+            "label": "Slides",
+            "href": "https://off-the-laptop.rajesh.workers.dev",
+            "gated": true
+          }
+        ]
       }
     ]
   },
@@ -413,14 +420,46 @@
       "Org-wide adoption patterns",
       "Software taste and the enduring role of human judgment"
     ],
+    "reading": [
+      {
+        "label": "SlopCodeBench: Measuring Code Quality Over Time",
+        "href": "https://scbench.ai"
+      },
+      {
+        "label": "Does AI Spending Translate to Faster Shipping?",
+        "href": "https://substack.com/home/post/p-221357696"
+      },
+      {
+        "label": "Steps of AI Adoption",
+        "href": "https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa"
+      },
+      {
+        "label": "Uber Engineering: Managing AI Coding Costs",
+        "href": "https://x.com/ubereng/status/2093444169037762840?s=43"
+      }
+    ],
     "sessions": [
       {
         "date": "Tue 12/1:",
-        "lead": "Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)"
+        "lead": "Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)",
+        "links": [
+          {
+            "label": "Slides",
+            "href": "https://docs.google.com/presentation/d/1_IFHgkackR6CIrV-emKKN65FD-1GJxvT0fmifVgSf-8/edit?usp=drive_link",
+            "gated": true
+          }
+        ]
       },
       {
         "date": "Thu 12/3:",
-        "lead": "Software taste and what's left for humans"
+        "lead": "Software taste and what's left for humans",
+        "links": [
+          {
+            "label": "Slides",
+            "href": "https://docs.google.com/presentation/d/1aNInh2nx8cvw5hy3qW6Nt3RfKoiw2oIMXml9min_H5I/edit?usp=sharing",
+            "gated": true
+          }
+        ]
       }
     ]
   }
